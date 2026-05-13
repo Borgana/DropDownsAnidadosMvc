@@ -1,0 +1,22 @@
+﻿@model DropDownsVM
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Dropdown's Anidados con .NET 10</h1>
+    <p>Desarrollado por Jorge Borgana Rodríguez</p>
+</div>
+
+<div class="row">
+    <div class="col-4">
+        <label for="sucursalDropdown">Sucursal:</label>
+        <select id="sucursalDropdown" class="form-control">
+            <option value="">Seleccione una sucursal</option>
+            @foreach (var sucursal in Model.Sucursales)
+            {
+                <option value="@sucursal.Id">@sucursal.Nombre</option>
+            }
+        </select>
+    </div>
+</div>
